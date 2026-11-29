@@ -41,7 +41,7 @@
 
 html[lang="bn"] {
   --f-display: 'Tiro Bangla', 'Noto Serif Bengali', serif;
-  --f-body: 'Hind Siliguri', 'Noto Sans Bengali', system-ui, sans-serif;
+  --f-body: 'Noto Sans Bengali', system-ui, sans-serif;
   --f-names: 'Tiro Bangla', 'Noto Serif Bengali', serif;
   --f-script: 'Tiro Bangla', serif;
   --tracking-eyebrow: .08em;
@@ -183,7 +183,7 @@ html[lang="bn"] .chip { font-size: .92rem; }
   border: 0; background: none; cursor: pointer; min-height: 36px; padding: .2rem .8rem; border-radius: 999px;
   font-size: .85rem; color: var(--brown-soft); transition: background .2s, color .2s;
 }
-.lang-switch__btn[lang="bn"] { font-family: 'Hind Siliguri', sans-serif; font-size: .95rem; }
+.lang-switch__btn[lang="bn"] { font-family: 'Noto Sans Bengali', sans-serif; font-size: .95rem; }
 .lang-switch__btn[lang="en"] { font-family: 'Jost', sans-serif; }
 .lang-switch__btn[aria-pressed="true"] { background: var(--brown); color: var(--ivory); }
 .lang-switch--block { margin-top: 1rem; }
@@ -395,7 +395,7 @@ html[lang="bn"] .countdown-block__title, html[lang="bn"] .mini-countdown__title 
   font-size: clamp(2rem, 1.5rem + 2.5vw, 3rem); line-height: 1; color: var(--brown);
   font-variant-numeric: tabular-nums;
 }
-html[lang="bn"] .countdown__num { font-family: 'Hind Siliguri', sans-serif; font-weight: 500; font-size: clamp(1.8rem, 1.3rem + 2.3vw, 2.7rem); }
+html[lang="bn"] .countdown__num { font-family: 'Tiro Bangla', serif; font-weight: 400; font-variant-numeric: normal; font-size: clamp(1.9rem, 1.4rem + 2.4vw, 2.8rem); }
 .countdown__num.tick { animation: tick .45s var(--ease); }
 .countdown__label { display: block; margin-top: .4rem; font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; color: var(--brown-soft); }
 html[lang="bn"] .countdown__label { font-size: .92rem; letter-spacing: 0; }
@@ -559,7 +559,7 @@ html[lang="en"] .event-card__alt { font-family: 'Tiro Bangla', serif; font-style
   border: 1px solid rgba(140, 106, 50, .16);
 }
 .event-card__dnum { font-family: 'Cormorant Garamond', serif; font-size: 3.4rem; line-height: 1; color: var(--gold-deep); font-weight: 500; }
-html[lang="bn"] .event-card__dnum { font-family: 'Hind Siliguri', sans-serif; font-size: 2.8rem; font-weight: 500; }
+html[lang="bn"] .event-card__dnum { font-family: 'Tiro Bangla', serif; font-size: 3rem; font-weight: 400; }
 .event-card__dmeta { display: grid; line-height: 1.35; }
 .event-card__dmeta span:first-child { font-family: var(--f-display); font-size: 1.25rem; color: var(--brown); }
 .event-card__dmeta span:last-child { font-size: .85rem; letter-spacing: .15em; text-transform: uppercase; color: var(--brown-soft); }
@@ -771,7 +771,7 @@ html[lang="bn"] .site-footer__names { font-size: clamp(2rem, 1.6rem + 2vw, 2.8re
   display: flex; flex-direction: column; justify-content: space-between;
 }
 .print-page:last-child { page-break-after: auto; break-after: auto; }
-.print-page[lang="bn"] { font-family: 'Hind Siliguri', sans-serif; font-size: 11.5pt; line-height: 1.7; }
+.print-page[lang="bn"] { font-family: 'Noto Sans Bengali', sans-serif; font-size: 11.5pt; line-height: 1.7; }
 .print-page::before { content: ""; position: absolute; inset: 8mm; border: 1.5pt solid #C6A46A; }
 .print-page::after { content: ""; position: absolute; inset: 10mm; border: .5pt solid rgba(198, 164, 106, .6); }
 .print-page > * { position: relative; z-index: 1; }
