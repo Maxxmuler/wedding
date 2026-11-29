@@ -49,6 +49,7 @@
       'hero.scroll': 'নিচে যান',
 
       'countdown.weddingTitle': 'পবিত্র বিবাহের বাকি',
+      'countdown.weddingCardTitle': 'বিবাহের বাকি',
       'countdown.receptionTitle': 'বৌভাতের বাকি',
       'countdown.days': 'দিন',
       'countdown.hours': 'ঘণ্টা',
@@ -255,6 +256,7 @@
       'hero.scroll': 'Scroll down',
 
       'countdown.weddingTitle': 'Counting down to the Holy Matrimony',
+      'countdown.weddingCardTitle': 'Counting down to the Wedding',
       'countdown.receptionTitle': 'Counting down to the Bou Bhat',
       'countdown.days': 'Days',
       'countdown.hours': 'Hours',

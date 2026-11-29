@@ -82,6 +82,9 @@
   function init() {
     const list = [];
     const w = document.getElementById('countdown-wedding');
+    const wc = document.getElementById('countdown-wedding-card');
+    if (wc) list.push(new Countdown(wc, document.getElementById('countdown-wedding-card-status'), 'wedding',
+      { live: 'countdown.weddingLive', done: 'countdown.weddingDone' }));
     const r = document.getElementById('countdown-reception');
     if (w) list.push(new Countdown(w, document.getElementById('countdown-wedding-status'), 'wedding',
       { live: 'countdown.weddingLive', done: 'countdown.weddingDone' }));
