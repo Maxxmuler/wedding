@@ -1068,3 +1068,143 @@ html[lang="bn"] .scripture figcaption { font-size: .95rem; letter-spacing: .02em
   .hero__bell--r { right: 7%; }
   .hero__bell::before { height: 22px; }
 }
+
+/* =========================================================================
+   COMPACT LAYOUT — tighter spacing & sizes (photo size unchanged)
+   ========================================================================= */
+body { font-size: clamp(.95rem, .92rem + .15vw, 1.02rem); line-height: 1.55; }
+html[lang="bn"] body { line-height: 1.65; }
+p { margin-bottom: .75em; }
+
+.eyebrow { margin-bottom: .45rem; }
+.divider { height: 30px; margin: .7rem auto; }
+.divider--sm { height: 22px; margin: .45rem auto; }
+.section { padding: clamp(2.6rem, 5.5vw, 4.2rem) 0; }
+.section-head { margin-bottom: clamp(1.4rem, 3vw, 2.2rem); }
+.section-title { font-size: clamp(1.8rem, 1.45rem + 1.8vw, 2.7rem); }
+.scripture { margin-top: .7rem; }
+.scripture p { font-size: clamp(1rem, .95rem + .3vw, 1.15rem); line-height: 1.45; }
+html[lang="bn"] .scripture p { line-height: 1.6; font-size: clamp(.95rem, .9rem + .25vw, 1.05rem); }
+.scripture figcaption { margin-top: .3rem; }
+
+.btn { min-height: 44px; padding: .6rem 1.3rem; }
+.btn--lg { min-height: 50px; padding: .75rem 1.9rem; }
+
+/* Hero: no longer forced to full screen height */
+.hero { min-height: 0; padding: calc(var(--header-h) + 1.2rem) 0 3rem; }
+.hero__crest { margin-bottom: .2rem; width: min(500px, 100%); }
+.hero__cross-wrap { height: 92px; }
+.hero__name { font-size: clamp(2rem, 1.3rem + 3.4vw, 4rem); line-height: 1.05; }
+html[lang="bn"] .hero__name { font-size: clamp(1.75rem, 1.2rem + 2.9vw, 3.3rem); line-height: 1.3; }
+.hero__amp { font-size: clamp(2.2rem, 1.8rem + 2.2vw, 3.4rem); }
+.hero__sub { margin-top: .7rem; font-size: clamp(1.1rem, 1rem + .6vw, 1.45rem); }
+.hero__dates { margin: .2rem auto 1.3rem; gap: clamp(.8rem, 3vw, 2rem); }
+.hero__date-day { font-size: clamp(1.15rem, 1.05rem + .6vw, 1.45rem); }
+.countdown-block__title, .mini-countdown__title { margin-bottom: .55rem; }
+.countdown { gap: clamp(.4rem, 1.5vw, .75rem); }
+.countdown__unit { padding: .7rem .2rem .55rem; border-radius: 12px; }
+.countdown__num { font-size: clamp(1.7rem, 1.3rem + 2vw, 2.5rem); }
+html[lang="bn"] .countdown__num { font-size: clamp(1.7rem, 1.3rem + 2vw, 2.4rem); }
+.countdown__label { margin-top: .25rem; }
+.hero__ctas { margin-top: 1.3rem; gap: .6rem; }
+.hero__scroll { bottom: .4rem; }
+
+/* Verse */
+.verse { padding: clamp(2.4rem, 5vw, 3.6rem) 0; }
+.verse__cross { width: 24px; height: 36px; margin-bottom: .8rem; }
+.verse__quote p { font-size: clamp(1.3rem, 1rem + 1.4vw, 2rem); line-height: 1.35; }
+html[lang="bn"] .verse__quote p { font-size: clamp(1.2rem, .95rem + 1.2vw, 1.8rem); line-height: 1.5; }
+.verse__ref { margin-top: .6rem; }
+
+/* Couple (photo frame size unchanged) */
+.couple__grid { gap: clamp(1.5rem, 3.5vw, 2.6rem); }
+.couple__caption { margin-top: 1rem; }
+.couple__people { gap: .7rem; }
+.person { padding: clamp(1.1rem, 3vw, 1.5rem); }
+.person__role { margin-bottom: .15rem; }
+.person__name { margin-bottom: .6rem; font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2rem); }
+.person__details { gap: .3rem; }
+.person__details > div { padding-top: .3rem; }
+
+/* Invitation card */
+.invite-card { padding: clamp(1.8rem, 5vw, 2.8rem) clamp(1.2rem, 5vw, 3.2rem); }
+.invite-card__ornament { margin-bottom: .3rem; }
+.invite-card__title { font-size: clamp(2rem, 1.6rem + 2vw, 2.9rem); }
+.invite-card__subtitle { margin: .15rem 0 .6rem; font-size: clamp(1.15rem, 1.05rem + .5vw, 1.4rem); }
+.invite-card__cross { margin-bottom: .5rem; }
+.invite-card__verse { font-size: 1.08rem; }
+.invite-card__verse-ref { margin-bottom: 1.1rem; }
+.invite-card__body p { margin-bottom: .7em; }
+.invite-card__salute { font-size: 1.2rem; }
+.invite-card__body strong { margin: .2em 0; font-size: 1.15em; }
+.invite-card__sign { margin-top: 1.1rem; }
+.invite-card__sign-name { font-size: 1.8rem; line-height: 1.2; }
+html[lang="bn"] .invite-card__sign-name { font-size: 1.4rem; }
+.invite-card__contact { margin-top: 1.2rem; padding-top: .9rem; }
+.phone-link { margin-top: .3rem; }
+.invite-actions { margin-top: 1.3rem; }
+
+/* Events */
+.events__grid { gap: clamp(1rem, 2.5vw, 1.5rem); }
+.event-card { padding: clamp(1.2rem, 3vw, 1.7rem); }
+.event-card__top { margin-bottom: .4rem; }
+.event-card__icon { width: 28px; height: 28px; }
+.event-card__title { font-size: clamp(1.5rem, 1.25rem + 1.1vw, 2rem); }
+.event-card__alt { margin: .05rem 0 .75rem; font-size: 1rem; }
+.event-card__date { padding: .6rem 1rem; margin-bottom: .85rem; }
+.event-card__dnum, html[lang="bn"] .event-card__dnum { font-size: 2.5rem; }
+.event-card__info { gap: .45rem; margin-bottom: .9rem; }
+.mini-countdown { margin-bottom: .9rem; padding-top: .75rem; }
+.event-card__actions { gap: .5rem; }
+.event-card__row { gap: .45rem; }
+.chip { min-height: 40px; padding: .4rem .7rem; }
+.calendar-panel { margin-top: clamp(1.2rem, 3vw, 1.8rem); padding: clamp(1.1rem, 3vw, 1.6rem); }
+.calendar-panel__head { margin-bottom: .8rem; }
+.calendar-panel__icon { width: 32px; height: 32px; }
+.calendar-panel__title { font-size: clamp(1.25rem, 1.1rem + .6vw, 1.55rem); }
+.calendar-panel__actions { margin-bottom: .9rem; gap: .5rem; }
+.howto__item summary { padding: .6rem .9rem; min-height: 44px; }
+.note { margin-top: .9rem; }
+
+/* Location */
+.location__grid { gap: clamp(1rem, 2.5vw, 1.5rem); }
+.loc-card__art { height: 110px; }
+.loc-card__pin { width: 46px; height: 46px; top: 22%; }
+.loc-card__pin svg { width: 22px; height: 22px; }
+.loc-card__body { padding: clamp(1.1rem, 3vw, 1.5rem); }
+.loc-card__venue { font-size: clamp(1.3rem, 1.15rem + .6vw, 1.6rem); margin-bottom: .25rem; }
+.loc-card__address { margin-bottom: .2rem; }
+.loc-card__when { margin-bottom: .9rem; }
+.note--center { margin-top: 1.3rem; }
+
+/* Share strip & footer */
+.share-strip { padding: clamp(2.2rem, 5vw, 3.2rem) 0; }
+.share-strip__title { margin-bottom: .3rem; }
+.share-strip__text { margin-bottom: 1rem; }
+.site-footer { padding: clamp(2.6rem, 5vw, 3.6rem) 0 calc(2rem + env(safe-area-inset-bottom)); }
+.site-footer__cross { width: 26px; height: 39px; margin-bottom: .8rem; }
+.site-footer__names { font-size: clamp(2.2rem, 1.8rem + 2vw, 3.1rem); }
+html[lang="bn"] .site-footer__names { font-size: clamp(1.7rem, 1.4rem + 1.5vw, 2.3rem); }
+.scripture--dark { margin-bottom: 1rem; }
+.site-footer__thanks { margin-bottom: 1.2rem; font-size: 1.05rem; }
+
+@media (max-width: 560px) {
+  .section { padding: 2.2rem 0; }
+  .hero { padding-bottom: 2.6rem; }
+  .hero__dates { gap: .5rem; }
+  .verse { padding: 2.2rem 0; }
+  .verse__figure { padding: 0 2.2rem; }
+}
+
+/* Phones: keep label + value on one row to save height */
+@media (max-width: 560px) {
+  .event-card__info > div { grid-template-columns: 82px 1fr; gap: .5rem; }
+  html[lang="en"] .event-card__info > div { grid-template-columns: 74px 1fr; }
+  .event-card__info dt { padding-top: .15em; }
+  .person__details > div { grid-template-columns: 62px 1fr; gap: .5rem; }
+  html[lang="en"] .person__details > div { grid-template-columns: 74px 1fr; }
+  .loc-card__art { height: 90px; }
+  .loc-card__actions .btn { flex: 1 1 140px; }
+  .calendar-panel__actions .btn { flex: 1 1 100%; }
+  .howto { gap: .4rem; }
+}

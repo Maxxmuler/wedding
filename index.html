@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Noto+Sans+Bengali:wght@300;400;500;600&family=Jost:wght@300;400;500&family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css?v=4">
+  <link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body class="is-locked">
 
@@ -200,8 +200,8 @@
       <nav class="nav" id="primary-nav" data-i18n-attr="aria-label:nav.label">
         <ul class="nav__list">
           <li><a class="nav__link" href="#home" data-i18n="nav.home"></a></li>
-          <li><a class="nav__link" href="#invitation" data-i18n="nav.invitation"></a></li>
           <li><a class="nav__link" href="#couple" data-i18n="nav.couple"></a></li>
+          <li><a class="nav__link" href="#invitation" data-i18n="nav.invitation"></a></li>
           <li><a class="nav__link" href="#events" data-i18n="nav.events"></a></li>
           <li><a class="nav__link" href="#location" data-i18n="nav.location"></a></li>
         </ul>
@@ -315,58 +315,6 @@
       </div>
     </section>
 
-    <!-- ===================== INVITATION ===================== -->
-    <section class="section invitation" id="invitation" aria-labelledby="invitation-heading">
-      <div class="container container--narrow">
-        <article class="invite-card reveal">
-          <span class="invite-card__corner invite-card__corner--tl" aria-hidden="true"></span>
-          <span class="invite-card__corner invite-card__corner--tr" aria-hidden="true"></span>
-          <span class="invite-card__corner invite-card__corner--bl" aria-hidden="true"></span>
-          <span class="invite-card__corner invite-card__corner--br" aria-hidden="true"></span>
-
-          <p class="invite-card__ornament" aria-hidden="true">❖ ✦ ❖</p>
-          <h2 class="invite-card__title" id="invitation-heading" data-i18n="inv.title"></h2>
-          <p class="invite-card__subtitle" data-i18n="inv.subtitle"></p>
-          <svg class="invite-card__cross" aria-hidden="true"><use href="#i-cross-s"/></svg>
-          <p class="invite-card__verse" data-i18n="inv.verse"></p>
-          <p class="invite-card__verse-ref" data-i18n="inv.verseRef"></p>
-
-          <div class="invite-card__body">
-            <p class="invite-card__salute" data-i18n="inv.salute"></p>
-            <p data-i18n="inv.greeting"></p>
-            <p data-i18n-html="inv.p1"></p>
-            <p data-i18n-html="inv.p2"></p>
-            <p data-i18n="inv.p3"></p>
-          </div>
-
-          <div class="invite-card__sign">
-            <p data-i18n="inv.signPre"></p>
-            <p class="invite-card__sign-name" data-i18n="inv.signName"></p>
-          </div>
-
-          <div class="invite-card__contact">
-            <p class="invite-card__contact-label" data-i18n="inv.contactLabel"></p>
-            <p data-i18n="inv.contactName"></p>
-            <a class="phone-link" href="tel:+8801923578849">
-              <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
-              <span data-i18n="inv.contactPhone"></span>
-            </a>
-          </div>
-        </article>
-
-        <div class="invite-actions reveal">
-          <button type="button" class="btn btn--gold" data-action="open-pdf">
-            <svg class="icon" aria-hidden="true"><use href="#i-pdf"/></svg>
-            <span data-i18n="pdf.button"></span>
-          </button>
-          <button type="button" class="btn btn--outline" data-action="open-share">
-            <svg class="icon" aria-hidden="true"><use href="#i-share"/></svg>
-            <span data-i18n="share.open"></span>
-          </button>
-        </div>
-      </div>
-    </section>
-
     <!-- ===================== COUPLE ===================== -->
     <section class="section section--tinted couple" id="couple" aria-labelledby="couple-heading">
       <div class="container">
@@ -417,6 +365,58 @@
               </dl>
             </article>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== INVITATION ===================== -->
+    <section class="section invitation" id="invitation" aria-labelledby="invitation-heading">
+      <div class="container container--narrow">
+        <article class="invite-card reveal">
+          <span class="invite-card__corner invite-card__corner--tl" aria-hidden="true"></span>
+          <span class="invite-card__corner invite-card__corner--tr" aria-hidden="true"></span>
+          <span class="invite-card__corner invite-card__corner--bl" aria-hidden="true"></span>
+          <span class="invite-card__corner invite-card__corner--br" aria-hidden="true"></span>
+
+          <p class="invite-card__ornament" aria-hidden="true">❖ ✦ ❖</p>
+          <h2 class="invite-card__title" id="invitation-heading" data-i18n="inv.title"></h2>
+          <p class="invite-card__subtitle" data-i18n="inv.subtitle"></p>
+          <svg class="invite-card__cross" aria-hidden="true"><use href="#i-cross-s"/></svg>
+          <p class="invite-card__verse" data-i18n="inv.verse"></p>
+          <p class="invite-card__verse-ref" data-i18n="inv.verseRef"></p>
+
+          <div class="invite-card__body">
+            <p class="invite-card__salute" data-i18n="inv.salute"></p>
+            <p data-i18n="inv.greeting"></p>
+            <p data-i18n-html="inv.p1"></p>
+            <p data-i18n-html="inv.p2"></p>
+            <p data-i18n="inv.p3"></p>
+          </div>
+
+          <div class="invite-card__sign">
+            <p data-i18n="inv.signPre"></p>
+            <p class="invite-card__sign-name" data-i18n="inv.signName"></p>
+          </div>
+
+          <div class="invite-card__contact">
+            <p class="invite-card__contact-label" data-i18n="inv.contactLabel"></p>
+            <p data-i18n="inv.contactName"></p>
+            <a class="phone-link" href="tel:+8801923578849">
+              <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+              <span data-i18n="inv.contactPhone"></span>
+            </a>
+          </div>
+        </article>
+
+        <div class="invite-actions reveal">
+          <button type="button" class="btn btn--gold" data-action="open-pdf">
+            <svg class="icon" aria-hidden="true"><use href="#i-pdf"/></svg>
+            <span data-i18n="pdf.button"></span>
+          </button>
+          <button type="button" class="btn btn--outline" data-action="open-share">
+            <svg class="icon" aria-hidden="true"><use href="#i-share"/></svg>
+            <span data-i18n="share.open"></span>
+          </button>
         </div>
       </div>
     </section>
@@ -767,12 +767,12 @@
   <!-- Toasts -->
   <div class="toast-region" id="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
 
-  <script src="js/config.js?v=4" defer></script>
-  <script src="js/language.js?v=4" defer></script>
-  <script src="js/countdown.js?v=4" defer></script>
-  <script src="js/calendar.js?v=4" defer></script>
-  <script src="js/sharing.js?v=4" defer></script>
-  <script src="js/pdf.js?v=4" defer></script>
-  <script src="js/main.js?v=4" defer></script>
+  <script src="js/config.js?v=5" defer></script>
+  <script src="js/language.js?v=5" defer></script>
+  <script src="js/countdown.js?v=5" defer></script>
+  <script src="js/calendar.js?v=5" defer></script>
+  <script src="js/sharing.js?v=5" defer></script>
+  <script src="js/pdf.js?v=5" defer></script>
+  <script src="js/main.js?v=5" defer></script>
 </body>
 </html>
