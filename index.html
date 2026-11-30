@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Noto+Sans+Bengali:wght@300;400;500;600&family=Jost:wght@300;400;500&family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/style.css?v=6">
 </head>
 <body class="is-locked">
 
@@ -203,7 +203,6 @@
           <li><a class="nav__link" href="#couple" data-i18n="nav.couple"></a></li>
           <li><a class="nav__link" href="#invitation" data-i18n="nav.invitation"></a></li>
           <li><a class="nav__link" href="#events" data-i18n="nav.events"></a></li>
-          <li><a class="nav__link" href="#location" data-i18n="nav.location"></a></li>
         </ul>
         <div class="nav__mobile-extra">
           <div class="lang-switch lang-switch--block" role="group" data-i18n-attr="aria-label:nav.language">
@@ -436,7 +435,12 @@
           <article class="event-card reveal" data-event="wedding" aria-labelledby="ev1-title">
             <div class="event-card__top">
               <span class="event-card__num" data-i18n="events.num1"></span>
-              <svg class="event-card__icon" aria-hidden="true"><use href="#i-church"/></svg>
+              <span class="event-card__top-tools">
+                <button type="button" class="event-card__share" data-action="share-event" data-event="wedding" data-i18n-attr="aria-label:events.share;title:events.share">
+                  <svg class="icon" aria-hidden="true"><use href="#i-share"/></svg>
+                </button>
+                <svg class="event-card__icon" aria-hidden="true"><use href="#i-church"/></svg>
+              </span>
             </div>
             <h3 class="event-card__title" id="ev1-title" data-i18n="ev.wedding.title"></h3>
             <p class="event-card__alt" data-i18n="ev.wedding.alt"></p>
@@ -447,13 +451,24 @@
                 <span data-i18n="ev.wedding.month"></span>
                 <span data-i18n="ev.wedding.day"></span>
               </span>
+              <span class="event-card__time"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span data-i18n="ev.wedding.time"></span></span>
             </div>
 
-            <dl class="event-card__info">
-              <div><dt><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span data-i18n="events.date"></span></dt><dd data-i18n="ev.wedding.date"></dd></div>
-              <div><dt><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span data-i18n="events.time"></span></dt><dd data-i18n="ev.wedding.time"></dd></div>
-              <div><dt><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg><span data-i18n="events.venue"></span></dt><dd><strong data-i18n="ev.wedding.venue"></strong><br><span data-i18n="ev.wedding.address"></span></dd></div>
-            </dl>
+            <div class="ev-map">
+              <a class="ev-map__art" data-map-open="wedding" href="#" target="_blank" rel="noopener" data-i18n-attr="aria-label:map.openFull">
+                <span class="ev-map__grid" aria-hidden="true"></span>
+                <span class="ev-map__road" aria-hidden="true"></span>
+                <span class="ev-map__pin" aria-hidden="true"><svg><use href="#i-church"/></svg></span>
+              </a>
+              <div class="ev-map__info">
+                <p class="ev-map__venue" data-i18n="ev.wedding.venue"></p>
+                <p class="ev-map__address" data-i18n="ev.wedding.address"></p>
+                <div class="ev-map__actions">
+                  <a class="chip chip--sm" data-map-open="wedding" href="#" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg><span data-i18n="map.open"></span></a>
+                  <a class="chip chip--sm" data-map-dir="wedding" href="#" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-directions"/></svg><span data-i18n="map.directions"></span></a>
+                </div>
+              </div>
+            </div>
 
             <div class="mini-countdown">
               <p class="mini-countdown__title" data-i18n="countdown.weddingCardTitle"></p>
@@ -472,12 +487,6 @@
                 <button type="button" class="chip" data-action="ics" data-event="wedding">
                   <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="cal.download"></span>
                 </button>
-                <a class="chip" data-map-open="wedding" href="#" target="_blank" rel="noopener">
-                  <svg class="icon" aria-hidden="true"><use href="#i-map"/></svg><span data-i18n="map.open"></span>
-                </a>
-                <button type="button" class="chip" data-action="share-event" data-event="wedding">
-                  <svg class="icon" aria-hidden="true"><use href="#i-share"/></svg><span data-i18n="events.share"></span>
-                </button>
               </div>
             </div>
           </article>
@@ -486,7 +495,12 @@
           <article class="event-card reveal" data-event="reception" aria-labelledby="ev2-title">
             <div class="event-card__top">
               <span class="event-card__num" data-i18n="events.num2"></span>
-              <svg class="event-card__icon" aria-hidden="true"><use href="#i-home"/></svg>
+              <span class="event-card__top-tools">
+                <button type="button" class="event-card__share" data-action="share-event" data-event="reception" data-i18n-attr="aria-label:events.share;title:events.share">
+                  <svg class="icon" aria-hidden="true"><use href="#i-share"/></svg>
+                </button>
+                <svg class="event-card__icon" aria-hidden="true"><use href="#i-home"/></svg>
+              </span>
             </div>
             <h3 class="event-card__title" id="ev2-title" data-i18n="ev.reception.title"></h3>
             <p class="event-card__alt" data-i18n="ev.reception.alt"></p>
@@ -497,13 +511,24 @@
                 <span data-i18n="ev.reception.month"></span>
                 <span data-i18n="ev.reception.day"></span>
               </span>
+              <span class="event-card__time"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span data-i18n="ev.reception.time"></span></span>
             </div>
 
-            <dl class="event-card__info">
-              <div><dt><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span data-i18n="events.date"></span></dt><dd data-i18n="ev.reception.date"></dd></div>
-              <div><dt><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span data-i18n="events.time"></span></dt><dd data-i18n="ev.reception.time"></dd></div>
-              <div><dt><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg><span data-i18n="events.venue"></span></dt><dd><strong data-i18n="ev.reception.venue"></strong><br><span data-i18n="ev.reception.address"></span></dd></div>
-            </dl>
+            <div class="ev-map ev-map--alt">
+              <a class="ev-map__art" data-map-open="reception" href="#" target="_blank" rel="noopener" data-i18n-attr="aria-label:map.openFull">
+                <span class="ev-map__grid" aria-hidden="true"></span>
+                <span class="ev-map__road" aria-hidden="true"></span>
+                <span class="ev-map__pin" aria-hidden="true"><svg><use href="#i-home"/></svg></span>
+              </a>
+              <div class="ev-map__info">
+                <p class="ev-map__venue" data-i18n="ev.reception.venue"></p>
+                <p class="ev-map__address" data-i18n="ev.reception.address"></p>
+                <div class="ev-map__actions">
+                  <a class="chip chip--sm" data-map-open="reception" href="#" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg><span data-i18n="map.open"></span></a>
+                  <a class="chip chip--sm" data-map-dir="reception" href="#" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-directions"/></svg><span data-i18n="map.directions"></span></a>
+                </div>
+              </div>
+            </div>
 
             <div class="mini-countdown">
               <p class="mini-countdown__title" data-i18n="countdown.receptionTitle"></p>
@@ -522,16 +547,11 @@
                 <button type="button" class="chip" data-action="ics" data-event="reception">
                   <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="cal.download"></span>
                 </button>
-                <a class="chip" data-map-open="reception" href="#" target="_blank" rel="noopener">
-                  <svg class="icon" aria-hidden="true"><use href="#i-map"/></svg><span data-i18n="map.open"></span>
-                </a>
-                <button type="button" class="chip" data-action="share-event" data-event="reception">
-                  <svg class="icon" aria-hidden="true"><use href="#i-share"/></svg><span data-i18n="events.share"></span>
-                </button>
               </div>
             </div>
           </article>
         </div>
+        <p class="note note--center reveal"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span data-i18n="loc.note"></span></p>
 
         <!-- Save both / calendar help -->
         <div class="calendar-panel reveal" id="calendar-panel">
@@ -585,65 +605,6 @@
       </div>
     </section>
 
-    <!-- ===================== LOCATION ===================== -->
-    <section class="section section--tinted location" id="location" aria-labelledby="location-heading">
-      <div class="container">
-        <header class="section-head reveal">
-          <p class="eyebrow" data-i18n="loc.eyebrow"></p>
-          <h2 class="section-title" id="location-heading" data-i18n="loc.title"></h2>
-          <svg class="divider divider--sm" aria-hidden="true"><use href="#i-divider"/></svg>
-        </header>
-
-        <div class="location__grid">
-          <article class="loc-card reveal">
-            <div class="loc-card__art" aria-hidden="true">
-              <div class="loc-card__grid"></div>
-              <span class="loc-card__route"></span>
-              <span class="loc-card__pin"><svg><use href="#i-church"/></svg></span>
-            </div>
-            <div class="loc-card__body">
-              <p class="loc-card__event" data-i18n="loc.ev1"></p>
-              <h3 class="loc-card__venue" data-i18n="ev.wedding.venue"></h3>
-              <address class="loc-card__address" data-i18n="ev.wedding.address"></address>
-              <p class="loc-card__when" data-i18n="loc.when1"></p>
-              <div class="loc-card__actions">
-                <a class="btn btn--gold" data-map-open="wedding" href="#" target="_blank" rel="noopener">
-                  <svg class="icon" aria-hidden="true"><use href="#i-map"/></svg><span data-i18n="map.openFull"></span>
-                </a>
-                <a class="btn btn--outline" data-map-dir="wedding" href="#" target="_blank" rel="noopener">
-                  <svg class="icon" aria-hidden="true"><use href="#i-directions"/></svg><span data-i18n="map.directions"></span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <article class="loc-card reveal">
-            <div class="loc-card__art loc-card__art--alt" aria-hidden="true">
-              <div class="loc-card__grid"></div>
-              <span class="loc-card__route"></span>
-              <span class="loc-card__pin"><svg><use href="#i-home"/></svg></span>
-            </div>
-            <div class="loc-card__body">
-              <p class="loc-card__event" data-i18n="loc.ev2"></p>
-              <h3 class="loc-card__venue" data-i18n="ev.reception.venue"></h3>
-              <address class="loc-card__address" data-i18n="ev.reception.address"></address>
-              <p class="loc-card__when" data-i18n="loc.when2"></p>
-              <div class="loc-card__actions">
-                <a class="btn btn--gold" data-map-open="reception" href="#" target="_blank" rel="noopener">
-                  <svg class="icon" aria-hidden="true"><use href="#i-map"/></svg><span data-i18n="map.openFull"></span>
-                </a>
-                <a class="btn btn--outline" data-map-dir="reception" href="#" target="_blank" rel="noopener">
-                  <svg class="icon" aria-hidden="true"><use href="#i-directions"/></svg><span data-i18n="map.directions"></span>
-                </a>
-              </div>
-            </div>
-          </article>
-        </div>
-        <p class="note note--center reveal"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span data-i18n="loc.note"></span></p>
-      </div>
-    </section>
-
-
     <!-- ===================== SHARE STRIP ===================== -->
     <section class="share-strip" aria-labelledby="share-heading">
       <div class="container container--narrow share-strip__inner reveal">
@@ -675,7 +636,6 @@
       <nav class="site-footer__nav" data-i18n-attr="aria-label:nav.footer">
         <a href="#invitation" data-i18n="nav.invitation"></a>
         <a href="#events" data-i18n="nav.events"></a>
-        <a href="#location" data-i18n="nav.location"></a>
       </nav>
     </div>
   </footer>
@@ -767,12 +727,12 @@
   <!-- Toasts -->
   <div class="toast-region" id="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
 
-  <script src="js/config.js?v=5" defer></script>
-  <script src="js/language.js?v=5" defer></script>
-  <script src="js/countdown.js?v=5" defer></script>
-  <script src="js/calendar.js?v=5" defer></script>
-  <script src="js/sharing.js?v=5" defer></script>
-  <script src="js/pdf.js?v=5" defer></script>
-  <script src="js/main.js?v=5" defer></script>
+  <script src="js/config.js?v=6" defer></script>
+  <script src="js/language.js?v=6" defer></script>
+  <script src="js/countdown.js?v=6" defer></script>
+  <script src="js/calendar.js?v=6" defer></script>
+  <script src="js/sharing.js?v=6" defer></script>
+  <script src="js/pdf.js?v=6" defer></script>
+  <script src="js/main.js?v=6" defer></script>
 </body>
 </html>
