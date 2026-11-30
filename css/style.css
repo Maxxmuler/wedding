@@ -1451,3 +1451,22 @@ html[lang="bn"] .chip--sm { font-size: .84rem; }
 
 /* Stack label above value inside the bride/groom cards (all languages, all widths) */
 html[lang] .person__details > div { grid-template-columns: 1fr; gap: 0; }
+
+/* =========================================================================
+   v7 — crisp light 3D names (replaces the blurry stacked-shadow version)
+   ========================================================================= */
+.hero__name {
+  /* deep gold fill; the shine band stays golden so letters never wash out */
+  background: linear-gradient(100deg, #5A3A1C 0%, #7A5529 30%, #A9813F 44%, #D2AE68 50%, #A9813F 56%, #7A5529 70%, #5A3A1C 100%);
+  background-size: 260% 100%;
+  -webkit-background-clip: text; background-clip: text;
+  color: transparent; -webkit-text-fill-color: transparent;
+  /* light, sharp emboss: one crisp golden edge + one soft short shadow */
+  filter: drop-shadow(0 1px 0 #EBD3A0) drop-shadow(0 1.5px 0 #B89155) drop-shadow(0 3px 2px rgba(62, 44, 35, .16));
+  transform: none;
+  animation: nameShine 8s ease-in-out infinite;
+  -webkit-font-smoothing: antialiased;
+}
+.hero__name + .hero__amp + .visually-hidden + .hero__name { animation-delay: -4s; }
+.hero__title { perspective: none; }
+.hero__title::before { filter: none; }
